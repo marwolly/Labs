@@ -1,0 +1,11 @@
+'use strict';
+
+const removeElement = (array, item) => {
+  const index = array.indexOf(item);
+  if (index !== -1) array.splice(index, 1);
+};
+
+const array = ['photo', 'text', 'video'];
+removeElement(array, 'video');
+removeElement(array, 'audio');
+console.log(array);
